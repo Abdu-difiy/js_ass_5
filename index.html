@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="Css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+
+</head>
+<body class="bg_color">
+    
+
+  
+
+    
+    <nav class="navbar navbar-expand-lg  bg_color">
+        <div class="container d-flex justify-content-between p-5">
+
+           <div class="mx-2">
+                 <a class=" d-flex text-decoration-none" href="">
+                    <img src="https://routeweather.netlify.app/images/logo@2x.png" alt="" class="" width="64" height="38">
+                    <div class=" ms-3">
+                        <h1 class="h1_st p-0 m-0">Weather</h1>
+                        <small class="site-description sm_st">tagline goes here</small>
+                    </div>
+                </a>
+           </div>
+
+            <div class="links mx-2">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                    <div class="navbar-nav">
+                        <ul class="menu ul_st gap-3">
+                            <li class="menu-item current-menu-item"><a class="a_st" id="HomeLink" href="#HomePage">Home</a></li>
+                            <li class="menu-item"><a class="a_st" href="#">News</a></li>
+                            <li class="menu-item"><a class="a_st" href="#">Live cameras</a></li>
+                            <li class="menu-item"><a class="a_st" href="#">Photos</a></li>
+                            <li class="menu-item"><a class="a_st" id="ContactLink" href="#ContactPage">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+            <section class="navbar-expand-lg Home" id="HomePage">
+
+                <div class="hero">
+                    <div class="container px-5">
+                        <form class="search-bar input-group">
+                            <input type="text" class=" rounded-pill position-relative bg_color text-white" placeholder="Find your location...">
+                            <button class="btn btn-primary rounded-pill position-absolute" type="button">Find</button>
+                        </form>
+
+                    </div>
+                </div>
+
+                <div class="container weather mx-auto pb-5">
+                    <div class="row mx-5">
+                        <div class="col-lg-4 col-12 m-0 p-0 ">
+                            <div class="today card content round_st_1 overflow-hidden">
+                                <div class="forecast-header headeer_1 d-flex justify-content-between p-2 " id="today">
+                                    <div class="day"></div>
+                                    <div class="date"></div>
+                                </div> 
+                                <div class="content p-3 " id="current">
+                                    <div class="location mx-2"></div>
+                                    <div class="degree d-flex d-lg-block justify-content-between">
+                                        <div class="num"><sup></sup></div>
+                                    
+                                        <div class="forecast-icon">
+                                            <img src="https://cdn.weatherapi.com/weather/64x64/day/113.png" alt="" width="90">
+                                        </div>	                              
+                                    </div>
+                                    <div class="custom py-3 weather_deg mx-2"></div>
+                                    <span class="me-2"><img class="px-1" src="imgs/icon-umberella.png" alt="">20%</span>
+                                    <span class="mx-2"><img class="px-1" src="imgs/icon-wind.png" alt="">18km/h</span>
+                                    <span class="mx-2"><img class="px-1" src="imgs/icon-compass.png" alt="">East</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="forecast-content col-lg-4 col-12 p-0 m-0">
+                            <div class="today card content_2">
+                                <div class="location headeer_2 text-center  p-2" id="today">
+                                    <div class="day"></div>
+                                </div> 
+                                <div class="content_2 p-3 text-center" id="current">
+                                    <div class="forecast-icon p-4">
+                                        <img src="https://cdn.weatherapi.com/weather/64x64/day/113.png" alt="" width="50">
+                                    </div>	                              
+                                    <div class="cont d-flex d-lg-block justify-content-between">
+                                        <div class="num"><sup></sup></div>
+                                        <small><sup></sup></small>
+                                    </div>
+                                    <div class="custom weather_deg p-3"></div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-lg-4 col-12 m-0 p-0 h-100 round_st_2 ">
+                            <div class="today card content round_st_2 overflow-hidden">
+                                <div class=" headeer_1 text-center p-2 round_st_2" id="today">
+                                    <div class="day"></div>
+                                </div> 
+                                <div class="content p-3 text-center round_st_2" id="current">
+                                    
+                                    <div class="forecast-icon p-4">
+                                        <img src="https://cdn.weatherapi.com/weather/64x64/day/113.png" alt="" width="50">
+                                    </div>	                              
+                                    <div class="cont d-flex d-lg-block justify-content-between">
+                                        <div class="num"><sup></sup></div>
+                                        <small><sup></sup></small>
+                                    
+                                    </div>
+                                    <div class="custom py-3 weather_deg"></div>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <footer class="site-footer py-5 footer_bg">
+                    <div class="container">
+                        <div class="row mx-5">
+                            <div class="col-md-8 me-5">
+                                <form class="search-bar input-group">
+                                    <input type="text" class=" rounded-pill position-relative bg_color text-white" placeholder="Enter your email to subscribe...">
+                                    <button class="btn btn-primary rounded-pill position-absolute" type="button">Find</button>
+                                </form>
+                            </div>
+                            <div class="col-md-2 col-md-offset-2">
+                                <div class="social-links mx-auto d-flex justify-content-between">
+
+                                    <div class="box"><a href="#"><i class="fa-brands fa-facebook"></i></a></div>
+                                    <div class="box"><a href="#"><i class="fa-brands fa-twitter"></i></a></div>
+                                    <div class="box"><a href="#"><i class="fa-brands fa-google-plus"></i></a></div>
+                                    <div class="box"><a href="#"><i class="fa-brands fa-pinterest"></i></a></div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                        <p class="copy_right py-4 mx-5 px-3">Copyright 2014 Company name. Designed by Themezy. All rights reserved</p>
+                    </div>
+                </footer>
+
+            </section>
+
+            <section class="d-none" id="ContactPage">
+
+                <div class="container">
+
+                    
+                    <form class="rounded-5 bg_div mx-5">
+                    
+                        <div class=" rounded-pill position-relative text-white p-3">
+                            <a class="mx-3 text-decoration-none tx_BFC1C8 home_style" href="/">Home</a>
+                            <span class="home_style"><i class="fa-solid fa-arrow-right"></i></span>
+                            <span class="mx-3 contact_style">Contact</span>
+                        </div>
+                    </form>
+
+					<div class="row py-5 mx-5 mb-5">
+                            <div class="col-md-5 rounded-3 bg_BFC1C8 p-3 h-auto ">
+								<div class="map h-75" data-latitude="-6.897789" data-longitude="107.621735"></div>
+								<div class="contact-info">
+									<address class="d-flex">
+										<img src="https://routeweather.netlify.app/images/icon-marker@2x.png" alt="" width="12" height="20">
+										<p class="tx_BFC1C8 mx-3 ">Company Name INC. <br>
+										2803 Avenue Street, Los Angeles</p>
+									</address>
+									
+									<a class="text-decoration-none tx_BFC1C8 me-3" href="#"><img class="mx-2" src="https://routeweather.netlify.app/images/icon-phone@2x.png" alt="" width="19" height="12">+1 800 314 235</a>
+									<a class="text-decoration-none tx_BFC1C8" href="#"><img class="mx-2" src="https://routeweather.netlify.app/images/icon-envelope@2x.png" alt="" width="16" height="12">contact@companyname.com</a>
+							    </div>
+						    </div>
+                            <div class="col-md-6 offset-1 text-start tx_BFC1C8">
+                                <h2 class="section-title">Contact us</h2>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Commodi consectetur inventore ducimus, facilis, numquam id soluta omnis eius recusandae nesciunt vero repellat harum cum. Nisi facilis odit hic, ipsum sed!</p>
+                                <form action="#" class="contact-form">
+                                    <div class="row">
+                                        <div class="col-md-6"><input class="rounded-pill inputat my-2 w-100" type="text" placeholder="Your name..."></div>
+                                        <div class="col-md-6"><input class="rounded-pill inputat my-2 w-100" type="email" placeholder="Email Addresss..."></div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-md-6"><input class="rounded-pill inputat mb-2 w-100" type="text" placeholder="Company name..."></div>
+                                        <div class="col-md-6"><input class="rounded-pill inputat mb-2 w-100" type="url" placeholder="Website..."></div>
+                                    </div>
+                                    <textarea class="col-12 tx_area inputat my-2 w -100" name="" placeholder="Message..."></textarea>
+                                    <div class="row">
+                                        <div class="col-2 offset-10 end-0 ">
+                                            <input class="btn btn-primary rounded-pill bg-primary text-light pe-3 p-2" type="submit" placeholder="Send message">
+                                        </div>
+                                    </div>
+                                </form>
+
+                            </div>
+                    </div>
+
+                    
+                </div>
+
+                <footer class="site-footer py-5 footer_bg">
+                    <div class="container">
+                        <div class="row mx-5">
+                            <div class="col-md-8 me-5">
+                                <form class="search-bar input-group">
+                                    <input type="text" class=" rounded-pill position-relative bg_color text-white" placeholder="Enter your email to subscribe...">
+                                    <button class="btn btn-primary rounded-pill position-absolute" type="button">Find</button>
+                                </form>
+                            </div>
+                            <div class="col-md-2 col-md-offset-2">
+                                <div class="social-links mx-auto d-flex justify-content-between">
+
+                                    <div class="box"><a href="#"><i class="fa-brands fa-facebook"></i></a></div>
+                                    <div class="box"><a href="#"><i class="fa-brands fa-twitter"></i></a></div>
+                                    <div class="box"><a href="#"><i class="fa-brands fa-google-plus"></i></a></div>
+                                    <div class="box"><a href="#"><i class="fa-brands fa-pinterest"></i></a></div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                        <p class="copy_right py-4 mx-5 px-3">Copyright 2014 Company name. Designed by Themezy. All rights reserved</p>
+                    </div>
+                </footer>
+
+            </section>
+         
+
+     <!-- Main Js -->
+    <script src="js/index.js"></script>
+
+    <!-- Bootstrap Js -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+
+    <!-- Sweet Alert_2 -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</body>
+</html>

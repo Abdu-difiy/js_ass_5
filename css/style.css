@@ -1,0 +1,236 @@
+
+
+
+.ul_st{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    text-decoration: none;
+    color: #FFFFFF;
+}
+
+.a_st{
+    text-decoration: none;
+    color: #FFFFFF;
+    border: 2px solid #1E202B;
+    font-weight: 400;
+    font-size: .875rem;
+    padding: .3rem 1.3rem;
+    margin: 5px
+    
+}
+
+.navbar .links .navbar-nav ul li a:hover,
+.navbar .links .navbar-nav ul li a.active {
+  color: #009AD8;
+    border: 2px solid #009AD8;
+    border-radius: 1.875rem;
+    -webkit-border-radius: 1.875rem;
+    -moz-border-radius: 1.875rem;
+    -ms-border-radius: 1.875rem;
+    -o-border-radius: 1.875rem;
+    transition: .4s;
+    -webkit-transition: .4s;
+    -moz-transition: .4s;
+    -ms-transition: .4s;
+    -o-transition: .4s;
+  
+}
+.inputat {
+    border: 1px solid #f9f9f9;  
+    background: transparent;    
+    color: #fff;              
+    outline: none;             
+    padding: 10px 15px;
+    transition: all 0.3s ease;   
+}
+
+.inputat:hover,
+.inputat:focus {
+    border: 1px solid #00bfff;
+    box-shadow: 0 0 5px #00bfff;
+}
+
+
+
+
+
+.bg_color{
+    background-color: #1E202B;
+}
+
+.h1_st{
+    font-size: 1rem;
+    font-weight: 700;
+    font-family: 'Roboto', sans-serif;
+    color: #FFFFFF;
+    text-decoration: none;
+    list-style: none;
+}
+.sm_st{
+    font-size: .625rem;
+    font-weight: 300;
+    color: #BFC1C8;
+    font-family: 'Roboto', sans-serif;
+}
+.hero{
+    background-image: url(../imgs/banner.png);
+     background-size: cover;
+      height: 350px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    
+}
+.search-bar {
+      background-color: #1e2230;
+      border-radius: 50px;
+      display: flex;
+      padding: 5px;
+      width: 100%;
+    }
+ .search-bar input {
+      border: none;
+      background: transparent;
+      color: #ccc;
+      padding: 10px 15px;
+      width: 800px;
+    }
+.search-bar input:focus {
+      outline: none;
+    }
+
+.search-bar button {
+      border-radius: 50px;
+      background: #009dff;
+      border: none;
+      padding: 10px 30px;
+      color: #fff;
+      font-weight: bold;
+      right: .3125rem;
+    }
+
+.weather {
+  margin-top: -100px;  /* يخلي الكروت تطلع لفوق فوق الصورة */
+  position: relative;
+  z-index: 2;
+}
+
+.headeer_1{
+    background-color: #2D303D;
+    color: #BFC1C8;
+}
+.content{
+    background-color: #323544;
+    color: #BFC1C8;
+    
+}
+.degree{
+    color: #FFFFFF;
+    font-size: 5.625rem;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+}
+.headeer_2{
+    background-color: #222531;
+    color: #BFC1C8;
+}
+.content_2{
+    background-color: #262936;
+    color: #BFC1C8;
+}
+.cont{
+    font-size: 1.5rem;
+    font-weight: 700;
+
+}
+
+.weather_deg{
+    color: #009AD8;
+}
+.card{
+    height: 480px;
+}
+.round_st_1{
+    border-radius: 10px 0 0 10px;
+    -webkit-border-radius: 10px 0 0 10px;
+    -moz-border-radius: 10px 0 0 10px;
+    -ms-border-radius: 10px 0 0 10px;
+    -o-border-radius: 10px 0 0 10px;
+}
+.round_st_2{
+    border-radius: 0 10px 10px 0;
+    -webkit-border-radius: 0 10px 10px 0;
+    -moz-border-radius: 0 10px 10px 0;
+    -ms-border-radius: 0 10px 10px 0;
+    -o-border-radius: 0 10px 10px 0;
+}
+.box{
+    padding: .625rem .81rem;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    background-color: #1E202B;
+}
+.footer_bg{
+    background-color: #262936;
+}
+.copy_right{
+    font-size: .875rem;
+    font-weight: 300;
+    color: #BFC1C8;
+    font-family: 'Roboto', sans-serif;
+}
+
+
+
+
+
+
+
+
+
+
+.bg_div{
+    background-color: #262936;
+}
+
+.tx_BFC1C8{
+    color: #BFC1C8;
+}
+.bg_BFC1C8{
+    
+    background-color: #262936;
+}
+.home_style{
+    font-size: 13px;
+    font-weight: 300;
+    font-family: 'Roboto', sans-serif;
+
+}
+.contact_style{
+    font-size: 13px;
+    font-weight: 300;
+    font-family: 'Roboto', sans-serif;
+    color: white;
+
+}
+.inputat{
+    background-color: #262936;
+    border: .7px solid #757575;
+    font-size: .875rem;
+    padding: .875rem;
+}
+.inputat {
+    border: .7px solid #009AD8;
+}
+.tx_area{
+    min-height: 150px;
+    border-radius: 30px;
+    -webkit-border-radius: 30px;
+    -moz-border-radius: 30px;
+    -ms-border-radius: 30px;
+    -o-border-radius: 30px;
+}
